@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+*.app/
+DiskSpaceTester
+DiskSpaceTester_arm64
+DiskSpaceTester_x86_64
+temp_rw.dmg
+
+# Windows
+*.exe
+
+# IDE
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
